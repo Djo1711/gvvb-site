@@ -1,5 +1,6 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { LOGO_BLANC } from "@/lib/fetes";
 
 interface PageHeaderProps {
   label: string;
@@ -29,7 +30,7 @@ export default function PageHeader({ label, title, description, bgImage, objectP
       {/* Logo filigrane */}
       <div className="absolute right-8 top-1/2 -translate-y-1/2 hidden md:block pointer-events-none select-none">
         <Image
-          src="/logo-gvvb-blanc.png"
+          src={LOGO_BLANC}
           alt=""
           width={180}
           height={180}

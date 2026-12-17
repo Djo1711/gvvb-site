@@ -4,6 +4,8 @@ import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { LOGO, MODE_FETES } from "@/lib/fetes";
+import Guirlande from "@/components/Guirlande";
 
 const links = [
   { href: "/", label: "Accueil" },
@@ -24,7 +26,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 flex items-center justify-between h-16">
         <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
           <Image
-            src="/logo-gvvb.png"
+            src={LOGO}
             alt="Logo GVVB"
             width={48}
             height={48}
@@ -76,6 +78,8 @@ export default function Navbar() {
           <span className={`block w-6 h-0.5 bg-gray-700 transition-transform duration-200 ${open ? "-translate-y-2 -rotate-45" : ""}`} />
         </button>
       </div>
+
+      {MODE_FETES && <Guirlande />}
 
       {open && (
         <div className="lg:hidden bg-white border-t border-gray-100 shadow-md">

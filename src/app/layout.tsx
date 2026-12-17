@@ -4,6 +4,8 @@ import { Oswald } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import Neige from "@/components/Neige";
+import { MODE_FETES } from "@/lib/fetes";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -98,6 +100,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        {MODE_FETES && <Neige />}
       </body>
     </html>
   );

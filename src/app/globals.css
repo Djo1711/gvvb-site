@@ -17,3 +17,42 @@ body {
   background: var(--color-background);
   color: var(--color-foreground);
 }
+
+/* ---------- Habillage des fêtes (src/lib/fetes.ts) ---------- */
+.flocon {
+  position: absolute;
+  top: -2rem;
+  color: #fff;
+  text-shadow: 0 0 2px rgba(27, 42, 74, 0.6), 0 0 6px rgba(56, 120, 200, 0.35);
+  line-height: 1;
+  animation-name: chute-neige;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes chute-neige {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(var(--drift, 0px), 55vh, 0) rotate(180deg); }
+  100% { transform: translate3d(0, 110vh, 0) rotate(360deg); }
+}
+
+.ampoule {
+  display: block;
+  width: 7px;
+  height: 11px;
+  margin-top: 5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  box-shadow: 0 0 6px 1px currentColor;
+  animation: scintille 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes scintille {
+  from { opacity: 1; }
+  to { opacity: 0.35; box-shadow: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .neige { display: none; }
+  .ampoule { animation: none; }
+}

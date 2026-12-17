@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import { DATE_LIMITE, DOSSIER, SAISON_CLUB, TOUTES_EQUIPES } from "@/lib/saison";
+import { LOGO, LOGO_BLANC, MODE_FETES } from "@/lib/fetes";
 
 export const metadata: Metadata = {
   title: "GVVB - Club de Volley-Ball à Garches et Vaucresson (92)",
@@ -18,6 +19,14 @@ const teams = TOUTES_EQUIPES.slice(0, 5).map((e) => ({
 }));
 
 const news = [
+  {
+    date: "Décembre 2026",
+    title: "Joyeuses fêtes de la part de toutes les équipes du GVVB !",
+    excerpt:
+      "Joueuses, joueurs, coachs et membres du bureau : toutes les équipes du GVVB vous souhaitent un joyeux Noël et de très belles fêtes de fin d'année ! Merci à toutes et à tous pour l'énergie et la bonne humeur de cette première partie de saison, ainsi qu'à nos supporters, aux familles et à nos partenaires pour leur soutien. Profitez bien de la trêve pour recharger les batteries : on se retrouve en janvier au gymnase pour une deuxième partie de saison pleine de beaux matchs. Bonne année 2027 à tous !",
+    featured: true,
+    festive: true,
+  },
   {
     date: "Octobre 2026",
     title: "La nouvelle saison est lancée !!",
@@ -80,6 +89,11 @@ export default function Home() {
           <span className="font-heading text-xs uppercase tracking-widest text-white/70">
             Garches · Vaucresson · Hauts-de-Seine
           </span>
+          {MODE_FETES && (
+            <span className="font-heading text-sm uppercase tracking-widest text-white bg-green-800/80 border border-white/30 px-4 py-1.5">
+              🎄 Joyeuses fêtes à tous !
+            </span>
+          )}
           <div className="flex flex-row gap-12 w-full" style={{ alignItems: "center" }}>
             <h1 className="font-heading font-bold text-4xl sm:text-6xl md:text-7xl text-white leading-tight flex-1">
               GARCHES
@@ -89,7 +103,7 @@ export default function Home() {
               VOLLEY-BALL
             </h1>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/logo-gvvb-blanc.png" alt="" className="hidden lg:block flex-shrink-0 pointer-events-none select-none" style={{ height: "15rem", width: "auto", alignSelf: "center" }} />
+            <img src={LOGO_BLANC} alt="" className="hidden lg:block flex-shrink-0 pointer-events-none select-none" style={{ height: "15rem", width: "auto", alignSelf: "center" }} />
           </div>
           <p className="text-gray-300 text-lg max-w-lg">
             Rejoignez un club passionné dans les Hauts-de-Seine. Loisir,
@@ -213,8 +227,12 @@ export default function Home() {
             {news.map((item) => (
               <article
                 key={item.title}
-                className={`bg-white p-8 border-l-4 border-gvvb-red shadow-sm hover:shadow-md transition-shadow ${"featured" in item && item.featured ? "md:col-span-2" : ""}`}
+                className={`p-8 border-l-4 shadow-sm hover:shadow-md transition-shadow ${"featured" in item && item.featured ? "md:col-span-2" : ""} ${"festive" in item && item.festive ? "flex flex-col sm:flex-row sm:items-center gap-6 border-green-700 bg-gradient-to-r from-white to-gvvb-red-light" : "bg-white border-gvvb-red"}`}
               >
+                {"festive" in item && item.festive && (
+                  <Image src={LOGO} alt="Logo de Noël du GVVB" width={160} height={160} className="flex-shrink-0 self-center sm:order-last" />
+                )}
+                <div>
                 <time className="font-heading text-xs uppercase tracking-widest text-gray-400">
                   {item.date}
                 </time>
@@ -242,6 +260,7 @@ export default function Home() {
                     ))}
                   </div>
                 )}
+                </div>
               </article>
             ))}
           </div>
@@ -346,7 +365,7 @@ export default function Home() {
         <Image src="/photos/celebration-f.jpg" alt="" fill className="object-cover object-top opacity-30" />
         <div className="absolute inset-0 bg-gvvb-navy/75" />
         <div className="absolute right-0 bottom-0 pointer-events-none select-none hidden lg:block">
-          <Image src="/logo-gvvb-blanc.png" alt="" width={320} height={320} className="" />
+          <Image src={LOGO_BLANC} alt="" width={320} height={320} className="" />
         </div>
         <div className="relative max-w-7xl mx-auto px-4 text-center flex flex-col items-center gap-6">
           <h2 className="font-heading font-bold text-3xl md:text-5xl text-white">
