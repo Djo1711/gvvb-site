@@ -224,6 +224,7 @@ export const POULES = [
   { code: "1FA", label: "Départementale F" },
   { code: "ARA", label: "Loisir Argent" },
   { code: "LFB", label: "4×4 Féminine" },
+  { code: "CFB", label: "M18 Féminine" },
 ] as const;
 
 /**
@@ -344,7 +345,7 @@ export const EQUIPES_JEUNES: Equipe[] = [
       "Mardi 18h30 - 20h15 · Le Rallec (Garches)",
       "Vendredi 18h30 - 20h30 · Yves Bodin (Garches)",
     ],
-    liens: [],
+    liens: [{ label: "M18 Féminin (CFB)", poule: "CFB" }],
   },
   {
     id: "m18-m21-mixte",
