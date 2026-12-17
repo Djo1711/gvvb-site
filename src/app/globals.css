@@ -17,3 +17,13 @@ body {
   background: var(--color-background);
   color: var(--color-foreground);
 }
+
+/* ---------- Habillage des fêtes (src/lib/fetes.ts) ---------- */
+.ampoule {
+  display: block;
+  width: 7px;
+  height: 11px;
+  margin-top: 5px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  box-shadow: 0 0 6px 1px currentColor;
+}

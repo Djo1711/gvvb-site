@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { LOGO_BLANC } from "@/lib/fetes";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -9,7 +10,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
         <div className="flex flex-col gap-3">
           <div className="flex items-center gap-4">
-            <Image src="/logo-gvvb-blanc.png" alt="Logo GVVB" width={56} height={56} className="h-14 w-auto" />
+            <Image src={LOGO_BLANC} alt="Logo GVVB" width={56} height={56} className="h-14 w-auto" />
             <span className="font-heading text-white font-bold text-xl">GVVB</span>
           </div>
           <p className="text-sm text-gray-400 leading-relaxed">
