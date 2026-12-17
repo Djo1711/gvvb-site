@@ -295,40 +295,15 @@ export const EQUIPES_COMPETITION: Equipe[] = [
 
 export const EQUIPES_JEUNES: Equipe[] = [
   {
-    id: "m11",
-    nom: "M11",
-    niveau: "École de volley",
-    genre: "Mixte",
-    coachs: ["Manu"],
-    description:
-      "Premiers pas sur le terrain : motricité, jeu en petits effectifs et découverte du volley dans la bonne humeur.",
-    photo: null,
-    creneaux: ["Mardi 17h - 18h30 · Le Rallec (Garches)"],
-    liens: [],
-  },
-  {
-    id: "m13-m15-garcons",
-    nom: "M13 / M15 Garçons",
+    id: "m18-m21-mixte",
+    nom: "M18 / M21 Mixte",
     niveau: "Formation",
-    genre: "Masculin",
-    coachs: ["Manu"],
+    genre: "Mixte",
+    coachs: ["Florian"],
     description:
-      "Apprentissage des fondamentaux techniques et du jeu à 6, avec une progression vers la compétition départementale.",
+      "Créneau mixte pour les grands jeunes : perfectionnement technique et transition vers les équipes seniors.",
     photo: null,
-    creneaux: ["Mardi 18h30 - 20h15 · Le Rallec (Garches)"],
-    liens: [],
-  },
-  {
-    // Ancre historique "m15-feminine" conservée : des liens externes pointent dessus.
-    id: "m15-feminine",
-    nom: "M13 / M15 Filles",
-    niveau: "Compétition Jeunes",
-    genre: "Féminin",
-    coachs: ["Manu", "Charles"],
-    description:
-      "Nos jeunes filles disputent le championnat départemental M15. Formation et compétition au programme pour nos futures championnes.",
-    photo: "/equipes/m15-feminine.jpg",
-    creneaux: ["Mercredi 18h30 - 20h30 · Le Rallec (Garches)"],
+    creneaux: ["Vendredi 18h30 - 20h30 · Yves Bodin (Garches)"],
     liens: [],
   },
   {
@@ -347,15 +322,40 @@ export const EQUIPES_JEUNES: Equipe[] = [
     liens: [],
   },
   {
-    id: "m18-m21-mixte",
-    nom: "M18 / M21 Mixte",
-    niveau: "Formation",
-    genre: "Mixte",
-    coachs: ["Florian"],
+    // Ancre historique "m15-feminine" conservée : des liens externes pointent dessus.
+    id: "m15-feminine",
+    nom: "M13 / M15 Filles",
+    niveau: "Compétition Jeunes",
+    genre: "Féminin",
+    coachs: ["Manu", "Charles"],
     description:
-      "Créneau mixte pour les grands jeunes : perfectionnement technique et transition vers les équipes seniors.",
+      "Nos jeunes filles disputent le championnat départemental M15. Formation et compétition au programme pour nos futures championnes.",
     photo: null,
-    creneaux: ["Vendredi 18h30 - 20h30 · Yves Bodin (Garches)"],
+    creneaux: ["Mercredi 18h30 - 20h30 · Le Rallec (Garches)"],
+    liens: [],
+  },
+  {
+    id: "m13-m15-garcons",
+    nom: "M13 / M15 Garçons",
+    niveau: "Formation",
+    genre: "Masculin",
+    coachs: ["Manu"],
+    description:
+      "Apprentissage des fondamentaux techniques et du jeu à 6, avec une progression vers la compétition départementale.",
+    photo: null,
+    creneaux: ["Mardi 18h30 - 20h15 · Le Rallec (Garches)"],
+    liens: [],
+  },
+  {
+    id: "m11",
+    nom: "M11",
+    niveau: "École de volley",
+    genre: "Mixte",
+    coachs: ["Manu"],
+    description:
+      "Premiers pas sur le terrain : motricité, jeu en petits effectifs et découverte du volley dans la bonne humeur.",
+    photo: null,
+    creneaux: ["Mardi 17h - 18h30 · Le Rallec (Garches)"],
     liens: [],
   },
 ];
