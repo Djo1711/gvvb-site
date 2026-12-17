@@ -1,4 +1,4 @@
-/** Guirlande lumineuse qui clignote sous le menu. */
+/** Guirlande lumineuse (fixe) sous le menu. */
 const COULEURS = ["#e11d2e", "#facc15", "#16a34a", "#f97316", "#38bdf8"];
 
 export default function Guirlande() {
@@ -12,7 +12,7 @@ export default function Guirlande() {
           <span
             key={i}
             className="ampoule"
-            style={{ backgroundColor: COULEURS[i % COULEURS.length], color: COULEURS[i % COULEURS.length], animationDelay: `${(i % 4) * 0.4}s` }}
+            style={{ backgroundColor: COULEURS[i % COULEURS.length], color: COULEURS[i % COULEURS.length] }}
           />
         ))}
       </div>
