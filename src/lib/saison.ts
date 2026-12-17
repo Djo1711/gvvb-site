@@ -267,7 +267,7 @@ export const EQUIPES_COMPETITION: Equipe[] = [
     coachs: ["Christelle"],
     description:
       "L'équipe masculine évolue en championnat départemental dans les Hauts-de-Seine.",
-    photo: "/equipes/dep-masculine-2026.jpg",
+    photo: "/equipes/dep-masculine-2026-12.jpg",
     creneaux: [
       "Lundi 20h - 22h30 · Yves du Manoir (Vaucresson)",
       "Mercredi 20h - 22h30 · Yves Bodin (Garches)",
@@ -283,7 +283,7 @@ export const EQUIPES_COMPETITION: Equipe[] = [
     coachs: ["Florian"],
     description:
       "L'équipe féminine évolue en championnat départemental dans les Hauts-de-Seine.",
-    photo: "/equipes/dep-feminine-2026.jpg",
+    photo: "/equipes/dep-feminine-2026-12.jpg",
     creneaux: [
       "Mercredi 20h - 22h30 · Yves Bodin (Garches)",
       "Vendredi 20h30 - 22h30 · Yves Bodin (Garches)",
@@ -339,7 +339,7 @@ export const EQUIPES_JEUNES: Equipe[] = [
     coachs: ["Lily"],
     description:
       "Groupe compétition pour les filles nées entre 2009 et 2011, avec deux entraînements hebdomadaires.",
-    photo: null,
+    photo: "/equipes/m18-filles.jpg",
     creneaux: [
       "Mardi 18h30 - 20h15 · Le Rallec (Garches)",
       "Vendredi 18h30 - 20h30 · Yves Bodin (Garches)",
@@ -370,7 +370,7 @@ export const EQUIPES_LOISIR: Equipe[] = [
     coachs: [],
     description:
       "L'équipe Loisir Argent évolue dans la poule Argent du championnat loisir mixte des Hauts-de-Seine. Une équipe mixte pour ceux qui veulent conjuguer compétition et plaisir du jeu.",
-    photo: "/equipes/loisir-or.jpg",
+    photo: "/equipes/loisir-argent.jpg",
     creneaux: ["Jeudi 20h - 22h30 · Yves du Manoir (Vaucresson)"],
     liens: [{ label: "Poule Argent (ARA)", poule: "ARA" }],
   },
@@ -382,7 +382,7 @@ export const EQUIPES_LOISIR: Equipe[] = [
     coachs: [],
     description:
       "Un créneau féminin dédié au jeu à 4 contre 4 : plus de touches de balle, plus de rythme, dans une ambiance conviviale.",
-    photo: null,
+    photo: "/equipes/loisir-4x4-feminine.jpg",
     creneaux: ["Mercredi 20h30 - 22h30 · Le Rallec (Garches)"],
     liens: [{ label: "Poule 4×4 Féminin (LFB)", poule: "LFB" }],
   },
