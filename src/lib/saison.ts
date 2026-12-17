@@ -267,7 +267,7 @@ export const EQUIPES_COMPETITION: Equipe[] = [
     coachs: ["Christelle"],
     description:
       "L'équipe masculine évolue en championnat départemental dans les Hauts-de-Seine.",
-    photo: "/equipes/dep-masculine-2026.jpg",
+    photo: "/equipes/dep-masculine-2026-12.jpg",
     creneaux: [
       "Lundi 20h - 22h30 · Yves du Manoir (Vaucresson)",
       "Mercredi 20h - 22h30 · Yves Bodin (Garches)",
@@ -295,15 +295,43 @@ export const EQUIPES_COMPETITION: Equipe[] = [
 
 export const EQUIPES_JEUNES: Equipe[] = [
   {
-    id: "m11",
-    nom: "M11",
-    niveau: "École de volley",
+    id: "m18-m21-mixte",
+    nom: "M18 / M21 Mixte",
+    niveau: "Formation",
     genre: "Mixte",
-    coachs: ["Manu"],
+    coachs: ["Florian"],
     description:
-      "Premiers pas sur le terrain : motricité, jeu en petits effectifs et découverte du volley dans la bonne humeur.",
+      "Créneau mixte pour les grands jeunes : perfectionnement technique et transition vers les équipes seniors.",
     photo: null,
-    creneaux: ["Mardi 17h - 18h30 · Le Rallec (Garches)"],
+    creneaux: ["Vendredi 18h30 - 20h30 · Yves Bodin (Garches)"],
+    liens: [],
+  },
+  {
+    id: "m18-filles",
+    nom: "M18 Filles",
+    niveau: "Compétition Jeunes",
+    genre: "Féminin",
+    coachs: ["Lily"],
+    description:
+      "Groupe compétition pour les filles nées entre 2009 et 2011, avec deux entraînements hebdomadaires.",
+    photo: "/equipes/m18-filles.jpg",
+    creneaux: [
+      "Mardi 18h30 - 20h15 · Le Rallec (Garches)",
+      "Vendredi 18h30 - 20h30 · Yves Bodin (Garches)",
+    ],
+    liens: [],
+  },
+  {
+    // Ancre historique "m15-feminine" conservée : des liens externes pointent dessus.
+    id: "m15-feminine",
+    nom: "M13 / M15 Filles",
+    niveau: "Compétition Jeunes",
+    genre: "Féminin",
+    coachs: ["Manu", "Charles"],
+    description:
+      "Nos jeunes filles disputent le championnat départemental M15. Formation et compétition au programme pour nos futures championnes.",
+    photo: null,
+    creneaux: ["Mercredi 18h30 - 20h30 · Le Rallec (Garches)"],
     liens: [],
   },
   {
@@ -319,43 +347,15 @@ export const EQUIPES_JEUNES: Equipe[] = [
     liens: [],
   },
   {
-    // Ancre historique "m15-feminine" conservée : des liens externes pointent dessus.
-    id: "m15-feminine",
-    nom: "M13 / M15 Filles",
-    niveau: "Compétition Jeunes",
-    genre: "Féminin",
-    coachs: ["Manu", "Charles"],
-    description:
-      "Nos jeunes filles disputent le championnat départemental M15. Formation et compétition au programme pour nos futures championnes.",
-    photo: "/equipes/m15-feminine.jpg",
-    creneaux: ["Mercredi 18h30 - 20h30 · Le Rallec (Garches)"],
-    liens: [],
-  },
-  {
-    id: "m18-filles",
-    nom: "M18 Filles",
-    niveau: "Compétition Jeunes",
-    genre: "Féminin",
-    coachs: ["Lily"],
-    description:
-      "Groupe compétition pour les filles nées entre 2009 et 2011, avec deux entraînements hebdomadaires.",
-    photo: null,
-    creneaux: [
-      "Mardi 18h30 - 20h15 · Le Rallec (Garches)",
-      "Vendredi 18h30 - 20h30 · Yves Bodin (Garches)",
-    ],
-    liens: [],
-  },
-  {
-    id: "m18-m21-mixte",
-    nom: "M18 / M21 Mixte",
-    niveau: "Formation",
+    id: "m11",
+    nom: "M11",
+    niveau: "École de volley",
     genre: "Mixte",
-    coachs: ["Florian"],
+    coachs: ["Manu"],
     description:
-      "Créneau mixte pour les grands jeunes : perfectionnement technique et transition vers les équipes seniors.",
+      "Premiers pas sur le terrain : motricité, jeu en petits effectifs et découverte du volley dans la bonne humeur.",
     photo: null,
-    creneaux: ["Vendredi 18h30 - 20h30 · Yves Bodin (Garches)"],
+    creneaux: ["Mardi 17h - 18h30 · Le Rallec (Garches)"],
     liens: [],
   },
 ];
@@ -370,7 +370,7 @@ export const EQUIPES_LOISIR: Equipe[] = [
     coachs: [],
     description:
       "L'équipe Loisir Argent évolue dans la poule Argent du championnat loisir mixte des Hauts-de-Seine. Une équipe mixte pour ceux qui veulent conjuguer compétition et plaisir du jeu.",
-    photo: "/equipes/loisir-or.jpg",
+    photo: "/equipes/loisir-argent.jpg",
     creneaux: ["Jeudi 20h - 22h30 · Yves du Manoir (Vaucresson)"],
     liens: [{ label: "Poule Argent (ARA)", poule: "ARA" }],
   },
@@ -382,7 +382,7 @@ export const EQUIPES_LOISIR: Equipe[] = [
     coachs: [],
     description:
       "Un créneau féminin dédié au jeu à 4 contre 4 : plus de touches de balle, plus de rythme, dans une ambiance conviviale.",
-    photo: null,
+    photo: "/equipes/loisir-4x4-feminine.jpg",
     creneaux: ["Mercredi 20h30 - 22h30 · Le Rallec (Garches)"],
     liens: [{ label: "Poule 4×4 Féminin (LFB)", poule: "LFB" }],
   },
